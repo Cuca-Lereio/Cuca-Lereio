@@ -15,7 +15,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e desenvolvo projeto
 | --- | --- |
 | [Site ZZZBR](https://github.com/Cuca-Lereio/site-zzzbr) | Protótipo de portal de comunidade com HTML, CSS, JavaScript, animações, SVG e design responsivo. |
 | [X-Men — Seleção de personagens](https://github.com/Cuca-Lereio/X-men_projectsite) | Interface de estudo front-end com manipulação do DOM, eventos e layout responsivo. |
-| Youkai | Projeto de automação para Discord desenvolvido com apoio de IA. Código público pendente de revisão de segurança. |
+| Youkai | Projeto de automação para Discord. Código público pendente de revisão de segurança. |
 
 ## Objetivo profissional
 
