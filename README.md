@@ -5,7 +5,9 @@ Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e desenvolvo projeto
 ## Tecnologias e interesses
 
 - **HTML, CSS e JavaScript:** interfaces interativas e responsivas.
-- **Python:** projetos de automação e integração com APIs.
+- **Python:** projetos de automação, programação assíncrona e integração com APIs.
+- **SQLite e SQL:** persistência de configurações e migração de dados.
+- **Linux:** monitoramento de recursos em aplicações.
 - **Git e GitHub:** organização e documentação de projetos.
 - **Tecnologia aplicada a comunidades digitais:** ferramentas, gestão e automação de processos.
 
