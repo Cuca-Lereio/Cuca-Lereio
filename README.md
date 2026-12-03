@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá! Sou Revyd Ribeiro Oliveira 👋
 
-<!--
-**Cuca-Lereio/Cuca-Lereio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e desenvolvo projetos práticos voltados a interfaces web, automação e comunidades digitais. Busco oportunidades para contribuir e evoluir profissionalmente na área de tecnologia.
 
-Here are some ideas to get you started:
+## Tecnologias e interesses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **HTML, CSS e JavaScript:** interfaces interativas e responsivas.
+- **Python:** projetos de automação e integração com APIs.
+- **Git e GitHub:** organização e documentação de projetos.
+- **Tecnologia aplicada a comunidades digitais:** ferramentas, gestão e automação de processos.
+
+## Projetos
+
+| Projeto | Descrição |
+| --- | --- |
+| [Site ZZZBR](https://github.com/Cuca-Lereio/site-zzzbr) | Protótipo de portal de comunidade com HTML, CSS, JavaScript, animações, SVG e design responsivo. |
+| [X-Men — Seleção de personagens](https://github.com/Cuca-Lereio/X-men_projectsite) | Interface de estudo front-end com manipulação do DOM, eventos e layout responsivo. |
+| Youkai | Projeto de automação para Discord desenvolvido com apoio de IA. Código público pendente de revisão de segurança. |
+
+## Objetivo profissional
+
+Oportunidades de entrada em desenvolvimento web, suporte técnico, automação e tecnologia da informação.
+
