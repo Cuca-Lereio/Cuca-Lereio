@@ -1,25 +1,17 @@
-# Olá! Sou Revyd Ribeiro Oliveira 👋
+# Revyd Ribeiro Oliveira
 
-Sou formado em Análise e Desenvolvimento de Sistemas (ADS) e desenvolvo projetos práticos voltados a interfaces web, automação e comunidades digitais. Busco oportunidades para contribuir e evoluir profissionalmente na área de tecnologia.
-
-## Tecnologias e interesses
-
-- **HTML, CSS e JavaScript:** interfaces interativas e responsivas.
-- **Python:** projetos de automação, programação assíncrona e integração com APIs.
-- **SQLite e SQL:** persistência de configurações e migração de dados.
-- **Linux:** monitoramento de recursos em aplicações.
-- **Git e GitHub:** organização e documentação de projetos.
-- **Tecnologia aplicada a comunidades digitais:** ferramentas, gestão e automação de processos.
+Formado em Análise e Desenvolvimento de Sistemas (ADS). Tenho interesse em desenvolvimento web, automação e suporte técnico. Neste perfil reúno alguns dos projetos que desenvolvi e mantenho.
 
 ## Projetos
 
-| Projeto | Descrição |
-| --- | --- |
-| [Site ZZZBR](https://github.com/Cuca-Lereio/site-zzzbr) | Protótipo de portal de comunidade com HTML, CSS, JavaScript, animações, SVG e design responsivo. |
-| [X-Men — Seleção de personagens](https://github.com/Cuca-Lereio/X-men_projectsite) | Interface de estudo front-end com manipulação do DOM, eventos e layout responsivo. |
-| Youkai | Projeto de automação para Discord. Código público pendente de revisão de segurança. |
+- **[Youkai](https://github.com/Cuca-Lereio/Youkai)** — Bot em Python para publicação de mídias, atendimento e moderação no Discord. Em operação na comunidade ZZZBR.
+- **[Site ZZZBR](https://github.com/Cuca-Lereio/site-zzzbr)** — Portal da comunidade, desenvolvido com HTML, CSS e JavaScript. [Acessar site](https://cuca-lereio.github.io/site-zzzbr/).
+- **[X-Men](https://github.com/Cuca-Lereio/X-men_projectsite)** — Projeto de estudo de front-end com seleção interativa de personagens. [Acessar demonstração](https://cuca-lereio.github.io/X-men_projectsite/).
 
-## Objetivo profissional
+## Tecnologias
 
-Oportunidades de entrada em desenvolvimento web, suporte técnico, automação e tecnologia da informação.
+HTML · CSS · JavaScript · Python · SQLite · SQL · Git · GitHub
 
+Também tenho experiência prática com integração de APIs, programação assíncrona e monitoramento de recursos em Linux.
+
+Estou em busca de oportunidades na área de tecnologia, especialmente em desenvolvimento, automação e suporte técnico.
